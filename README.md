@@ -16,7 +16,7 @@ I enjoy building practical applications and solving technical problems.
 - **Tools:** Git, GitHub, Postman, Eclipse
 - **Other:** API Integration, Debugging, Agile/Scrum
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,Reactjs,Java,Springboot,Mysql,Postman)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,react,java,spring,mysql,postman)](https://skillicons.dev)
 
 ### 🌱 Currently Exploring
 
