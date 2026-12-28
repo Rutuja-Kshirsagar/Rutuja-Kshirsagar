@@ -1,16 +1,43 @@
-## Hi there 👋
 
-<!--
-**Rutuja-Kshirsagar/Rutuja-Kshirsagar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Rutuja Kshirsagar 👋
 
-Here are some ideas to get you started:
+### Java Full Stack Developer | Java | Spring Boot | React.js
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Software Developer with around 2 years of industrial experience in enterprise application development, backend services, REST APIs, and database management.
+
+I enjoy building practical applications and solving technical problems.
+
+### 💻 Technical Skills
+
+- **Languages:** Java, JavaScript, SQL
+- **Backend:** Spring Boot, REST APIs, Microservices
+- **Frontend:** React.js, HTML5, CSS3, Bootstrap
+- **Database:** MySQL
+- **Tools:** Git, GitHub, Postman, Eclipse
+- **Other:** API Integration, Debugging, Agile/Scrum
+
+### 🌱 Currently Exploring
+
+- Advanced Java and Spring Boot
+- Microservices Architecture
+- AWS Cloud Services
+- Data Structures and Algorithms
+
+### 💼 Professional Experience
+
+- System Engineer at EdgeVerve Systems Limited
+- Worked on enterprise digital banking applications.
+- Contributed to backend services, API integration, and application enhancements.
+
+### 📂 Featured Projects
+
+- Java Spring Boot Projects
+- React.js Applications
+- REST API Development
+
+### 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/rutuja-kshirsagar-eng/
+- GitHub: https://github.com/Rutuja-Kshirsagar
+
+Thanks for visiting my profile! 😊
